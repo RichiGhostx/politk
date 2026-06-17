@@ -1,0 +1,48 @@
+# .gitignore
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Go
+*.o
+*.a
+*.so
+*.mod
+*.sum
+vendor/
+
+# Astro/Build
+dist/
+.astro/
+.vercel/
+
+# Environment
+.env.local
+.env.*.local
+.env
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
